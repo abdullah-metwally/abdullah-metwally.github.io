@@ -32,10 +32,6 @@ header.site .wrap{
   gap:16px;padding-block:14px;
 }
 .brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:16px}
-.mono{
-  width:38px;height:38px;border-radius:10px;background:var(--accent);color:#fff;
-  display:grid;place-items:center;font-weight:700;font-size:15px;flex:0 0 auto;
-}
 nav.lang{display:flex;align-items:center;gap:14px;font-size:15px}
 nav.lang a[aria-current="true"]{color:var(--ink);font-weight:700}
 nav.lang .sep{color:var(--line)}
